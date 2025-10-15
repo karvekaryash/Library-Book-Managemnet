@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    background-image: url("https://assets.ccbp.in/frontend/dynamic-webapps/library-management-bg.png");
+    width: 100vw;
+    height: 30vh;
+    background-size: cover;
+}
+
+.displayBook {
+    width: 100%;
+    /* Makes image responsive */
+    max-width: 180px;
+    height: auto;
+    /* Maintain aspect ratio */
+    margin-bottom: 10px;
+}
+
+.searchIn {
+    height: 40px;
+    width: 250px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.BookContainer {
+    text-align: center;
+}
+
+.cen {
+    text-align: center;
+}
+
+.LM {
+    color: white;
+}
+
+.displayBook {
+    height: 250px;
+    width: 180px;
+
+}
